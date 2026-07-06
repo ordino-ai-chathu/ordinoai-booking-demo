@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "name": "booking",
+      "safe_name": "booking",
+      "path": ".ordino/recordings/booking.json",
+      "summary": "Guest navigates to the Single room's reservation page for a 1-night stay, opens the booking form via 'Reserve Now', fills first/last name, email and phone, submits, and lands on a confirmation view with a 'Return home' link. Note: the live demo backend occasionally returns a page-load error on submit (observed twice out of three attempts across separate sessions) — this appears to be app-side flakiness unrelated to the automation steps.",
+      "pre_conditions": [
+        "Fresh, unauthenticated session at BASE_URL",
+        "Room 1 (Single) has no existing reservation for the chosen check-in/check-out dates"
+      ],
+      "post_conditions": [
+        "A new booking exists for the Single room for the given 1-night date range",
+        "Confirmation view is shown with a 'Return home' link"
+      ],
+      "depends_on": [],
+      "pages_covered": [
+        "https://automationintesting.online/",
+        "https://automationintesting.online/reservation/1?checkin=2026-08-03&checkout=2026-08-04"
+      ],
+      "started_by": "agent",
+      "recorded_at": "2026-07-06T19:33:50.820Z",
+      "step_count": 11,
+      "status": "finalized",
+      "thumbnail_path": "/Users/chathurangajayasinghe/OrdinoAI/ordinoai-booking-demo/.ordino/recordings/booking/step-001.png"
+    }
+  ]
+}

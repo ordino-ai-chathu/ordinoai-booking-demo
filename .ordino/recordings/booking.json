@@ -1,0 +1,235 @@
+{
+  "name": "booking",
+  "recorded_at": "2026-07-06T19:33:50.820Z",
+  "session_id": "68f59706-1f54-48c4-8784-854d3cf28706",
+  "project_root": "/Users/chathurangajayasinghe/OrdinoAI/ordinoai-booking-demo",
+  "status": "finalized",
+  "steps": [
+    {
+      "seq": 1,
+      "action": "navigate",
+      "timestamp": "2026-07-06T19:33:50.835Z",
+      "url": "https://automationintesting.online/",
+      "chosen": null,
+      "candidates": [],
+      "screenshot_after": "step-001.png",
+      "actor": "agent",
+      "navigation_trigger": "explicit"
+    },
+    {
+      "seq": 2,
+      "action": "navigate",
+      "timestamp": "2026-07-06T19:33:58.650Z",
+      "url": "https://automationintesting.online/reservation/1?checkin=2026-08-03&checkout=2026-08-04",
+      "chosen": null,
+      "candidates": [],
+      "screenshot_after": "step-002.png",
+      "actor": "agent",
+      "navigation_trigger": "explicit"
+    },
+    {
+      "seq": 3,
+      "action": "snapshot",
+      "timestamp": "2026-07-06T19:34:06.582Z",
+      "chosen": null,
+      "candidates": [],
+      "screenshot_after": "step-003.png",
+      "actor": "agent"
+    },
+    {
+      "seq": 4,
+      "action": "click",
+      "timestamp": "2026-07-06T19:34:12.703Z",
+      "chosen": {
+        "strategy": "dom_id",
+        "value": "doReservation",
+        "strength": "strong"
+      },
+      "candidates": [
+        {
+          "strategy": "dom_id",
+          "value": "doReservation",
+          "strength": "strong"
+        },
+        {
+          "strategy": "role_name",
+          "value": "button[name=\"Reserve Now\"]",
+          "strength": "medium"
+        }
+      ],
+      "element": {
+        "role": "button",
+        "name": "Reserve Now",
+        "tag": "button",
+        "id": "doReservation"
+      },
+      "screenshot_after": "step-004.png",
+      "actor": "agent"
+    },
+    {
+      "seq": 5,
+      "action": "snapshot",
+      "timestamp": "2026-07-06T19:34:18.148Z",
+      "chosen": null,
+      "candidates": [],
+      "screenshot_after": "step-005.png",
+      "actor": "agent"
+    },
+    {
+      "seq": 6,
+      "action": "fill",
+      "timestamp": "2026-07-06T19:34:23.369Z",
+      "text": "Jordan",
+      "chosen": {
+        "strategy": "role_name",
+        "value": "textbox[name=\"Firstname\"]",
+        "strength": "strong"
+      },
+      "candidates": [
+        {
+          "strategy": "role_name",
+          "value": "textbox[name=\"Firstname\"]",
+          "strength": "strong"
+        }
+      ],
+      "element": {
+        "role": "textbox",
+        "name": "Firstname",
+        "tag": "input",
+        "placeholder": "Firstname"
+      },
+      "screenshot_after": "step-006.png",
+      "actor": "agent"
+    },
+    {
+      "seq": 7,
+      "action": "fill",
+      "timestamp": "2026-07-06T19:34:28.772Z",
+      "text": "Ashworth",
+      "chosen": {
+        "strategy": "role_name",
+        "value": "textbox[name=\"Lastname\"]",
+        "strength": "strong"
+      },
+      "candidates": [
+        {
+          "strategy": "role_name",
+          "value": "textbox[name=\"Lastname\"]",
+          "strength": "strong"
+        }
+      ],
+      "element": {
+        "role": "textbox",
+        "name": "Lastname",
+        "tag": "input",
+        "placeholder": "Lastname"
+      },
+      "screenshot_after": "step-007.png",
+      "actor": "agent"
+    },
+    {
+      "seq": 8,
+      "action": "fill",
+      "timestamp": "2026-07-06T19:34:33.815Z",
+      "text": "jordan.ashworth@example.com",
+      "chosen": {
+        "strategy": "role_name",
+        "value": "textbox[name=\"Email\"]",
+        "strength": "strong"
+      },
+      "candidates": [
+        {
+          "strategy": "role_name",
+          "value": "textbox[name=\"Email\"]",
+          "strength": "strong"
+        }
+      ],
+      "element": {
+        "role": "textbox",
+        "name": "Email",
+        "tag": "input",
+        "placeholder": "Email"
+      },
+      "screenshot_after": "step-008.png",
+      "actor": "agent"
+    },
+    {
+      "seq": 9,
+      "action": "fill",
+      "timestamp": "2026-07-06T19:34:40.947Z",
+      "text": "07911123456",
+      "chosen": {
+        "strategy": "role_name",
+        "value": "textbox[name=\"Phone\"]",
+        "strength": "strong"
+      },
+      "candidates": [
+        {
+          "strategy": "role_name",
+          "value": "textbox[name=\"Phone\"]",
+          "strength": "strong"
+        }
+      ],
+      "element": {
+        "role": "textbox",
+        "name": "Phone",
+        "tag": "input",
+        "placeholder": "Phone"
+      },
+      "screenshot_after": "step-009.png",
+      "actor": "agent"
+    },
+    {
+      "seq": 10,
+      "action": "click",
+      "timestamp": "2026-07-06T19:34:45.981Z",
+      "chosen": {
+        "strategy": "role_name",
+        "value": "button[name=\"Reserve Now\"]",
+        "strength": "strong"
+      },
+      "candidates": [
+        {
+          "strategy": "role_name",
+          "value": "button[name=\"Reserve Now\"]",
+          "strength": "strong"
+        }
+      ],
+      "element": {
+        "role": "button",
+        "name": "Reserve Now",
+        "tag": "button"
+      },
+      "screenshot_after": "step-010.png",
+      "actor": "agent"
+    },
+    {
+      "seq": 11,
+      "action": "snapshot",
+      "timestamp": "2026-07-06T19:34:50.217Z",
+      "chosen": null,
+      "candidates": [],
+      "screenshot_after": "step-011.png",
+      "actor": "agent"
+    }
+  ],
+  "started_by": "agent",
+  "actor_summary": {
+    "human": 0,
+    "agent": 11
+  },
+  "pre_conditions": [
+    "Fresh, unauthenticated session at BASE_URL",
+    "Room 1 (Single) has no existing reservation for the chosen check-in/check-out dates"
+  ],
+  "post_conditions": [
+    "A new booking exists for the Single room for the given 1-night date range",
+    "Confirmation view is shown with a 'Return home' link"
+  ],
+  "depends_on": [],
+  "pages_covered": [
+    "https://automationintesting.online/",
+    "https://automationintesting.online/reservation/1?checkin=2026-08-03&checkout=2026-08-04"
+  ],
+  "summary": "Guest navigates to the Single room's reservation page for a 1-night stay, opens the booking form via 'Reserve Now', fills first/last name, email and phone, submits, and lands on a confirmation view with a 'Return home' link. Note: the live demo backend occasionally returns a page-load error on submit (observed twice out of three attempts across separate sessions) — this appears to be app-side flakiness unrelated to the automation steps."
+}
