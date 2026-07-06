@@ -2,5 +2,9 @@
   "guestFirstName": "Jordan",
   "guestLastName": "Ashworth",
   "guestEmail": "jordan.ashworth@example.com",
-  "guestPhone": "07911123456"
+  "guestPhone": "07911123456",
+  "altGuestFirstName": "sdfsf",
+  "altGuestLastName": "sdfsf",
+  "altGuestEmail": "sdfs@sdfs.ds",
+  "altGuestPhone": "01702564444"
 }

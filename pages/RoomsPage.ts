@@ -5,6 +5,17 @@ import { BasePage } from './BasePage';
 export class RoomsPage extends BasePage {
   readonly path = '/';
 
+  // ── Locators ──────────────────────────────────────────────────────────
+  // locator-helper: nth (low confidence — the same "Rooms" link appears in
+  // both the header nav and the footer; both point to the same #rooms
+  // anchor so index 1 (header, first in DOM order) is functionally correct
+  // either way)
+  private roomsNavLink = this.page.locator('(//a[normalize-space(text())="Rooms"])[1]');
+  // locator-helper: nth (low confidence — the 3 room cards render identical
+  // "Book now" links with no distinguishing attribute; index 3 is the
+  // rightmost card, confirmed as the Suite room)
+  private bookSuiteRoomLink = this.page.locator('(//a[normalize-space(text())="Book now"])[3]');
+
   // ── Steps ──────────────────────────────────────────────────────────────
   /**
    * Navigates to the home page and waits for it to load.
@@ -13,6 +24,24 @@ export class RoomsPage extends BasePage {
   async step_navigate(): Promise<this> {
     await this.page.goto(this.path);
     await this.waitForPageLoad();
+    return this;
+  }
+
+  /**
+   * Clicks "Rooms" in the nav to jump to the rooms section.
+   * @returns this for chaining
+   */
+  async step_openRoomsSection(): Promise<this> {
+    await this.roomsNavLink.click();
+    return this;
+  }
+
+  /**
+   * Opens the Suite room's reservation page from the rooms section.
+   * @returns this for chaining
+   */
+  async step_bookSuiteRoom(): Promise<this> {
+    await this.bookSuiteRoomLink.click();
     return this;
   }
 

@@ -2,6 +2,25 @@
   "version": 1,
   "entries": [
     {
+      "name": "Rooms List",
+      "safe_name": "Rooms-List",
+      "path": ".ordino/recordings/Rooms-List.json",
+      "summary": "",
+      "pre_conditions": [],
+      "post_conditions": [],
+      "depends_on": [],
+      "pages_covered": [
+        "https://automationintesting.online/",
+        "https://automationintesting.online/#rooms",
+        "https://automationintesting.online/reservation/3?checkin=2026-07-06&checkout=2026-07-07"
+      ],
+      "started_by": "human",
+      "recorded_at": "2026-07-06T20:16:15.905Z",
+      "step_count": 31,
+      "status": "finalized",
+      "thumbnail_path": "/Users/chathurangajayasinghe/OrdinoAI/ordinoai-booking-demo/.ordino/recordings/Rooms-List/step-001.png"
+    },
+    {
       "name": "booking",
       "safe_name": "booking",
       "path": ".ordino/recordings/booking.json",
@@ -22,8 +41,8 @@
       "started_by": "agent",
       "recorded_at": "2026-07-06T19:33:50.820Z",
       "step_count": 11,
-      "status": "finalized",
-      "thumbnail_path": "/Users/chathurangajayasinghe/OrdinoAI/ordinoai-booking-demo/.ordino/recordings/booking/step-001.png"
+      "thumbnail_path": "/Users/chathurangajayasinghe/OrdinoAI/ordinoai-booking-demo/.ordino/recordings/booking/step-001.png",
+      "status": "finalized"
     }
   ]
 }

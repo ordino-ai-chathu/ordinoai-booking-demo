@@ -22,6 +22,29 @@ export class BookingPage extends BasePage {
 
   // ── Steps ──────────────────────────────────────────────────────────────
   /**
+   * Re-navigates to the current room's reservation page with a future
+   * 1-night stay computed at run time. The on-page calendar does not update
+   * the selected range once check-in/check-out arrive via URL query params
+   * (confirmed live: clicking day cells has no visible effect), so dates are
+   * changed by re-navigating rather than clicking the calendar.
+   * @returns this for chaining
+   */
+  async step_selectFutureStayDates(): Promise<this> {
+    const iso = (daysFromNow: number) => {
+      const d = new Date();
+      d.setDate(d.getDate() + daysFromNow);
+      return d.toISOString().slice(0, 10);
+    };
+    const offsetDays = 60 + Math.floor(Math.random() * 300);
+    const checkin = iso(offsetDays);
+    const checkout = iso(offsetDays + 1);
+    const roomPath = new URL(this.page.url()).pathname;
+    await this.page.goto(`${roomPath}?checkin=${checkin}&checkout=${checkout}`);
+    await this.waitForPageLoad();
+    return this;
+  }
+
+  /**
    * Opens the guest details form via Reserve Now.
    * @returns this for chaining
    */

@@ -15,4 +15,16 @@ test.describe('Shady Meadows B&B - Booking', () => {
     await bookingPage.verify_confirmationVisible();
   });
 
+  // scenario: Reserve a room from the rooms list
+  test('[AC-2] should confirm a reservation via the rooms list', async ({ roomsPage, bookingPage }) => {
+    await roomsPage.step_navigate();
+    await roomsPage.step_openRoomsSection();
+    await roomsPage.step_bookSuiteRoom();
+    await bookingPage.step_selectFutureStayDates();
+    await bookingPage.step_openBookingForm();
+    await bookingPage.step_fillGuestDetails(expected.altGuestFirstName, expected.altGuestLastName, expected.altGuestEmail, expected.altGuestPhone);
+    await bookingPage.step_submitBooking();
+    await bookingPage.verify_confirmationVisible();
+  });
+
 });
